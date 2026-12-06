@@ -1,0 +1,20 @@
+
+
+OUTPUT:
+
+(.venv) C:\Users\DEEPTHI SREE\OneDrive\Desktop\AI-Core>py 3_groq_chat.py
+Chat Turn 1:
+Use a **for** loop to iterate over each element in the list, and you can handle each item inside the loop body.  
+
+```python
+for food in ['apple', 'milk', 'rice', 'maggi', 'mushroom', 'chat-masala']:
+    print(food)
+```
+Chat Turn 2 (remembers Turn 1):
+Use `str.startswith('m')` inside the loop to test each item, and only print when the test is true.  
+
+```python
+for food in ['apple', 'milk', 'rice', 'maggi', 'mushroom', 'chat-masala']:
+    if food.startswith('m'):
+        print(food)   # prints: milk, mushroom
+```

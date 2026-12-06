@@ -1,0 +1,60 @@
+OUTPUT:
+
+
+
+
+(.venv) C:\Users\DEEPTHI SREE\OneDrive\Desktop\AI-Core\Day-02>py json_test.py
+
+Ticket 1: I cannot log in to my account. It says incorrect password.
+Groq: {
+    "category": "Account",
+    "confidence": 0.98
+}
+Ollama: {
+    "category": "Account",
+    "confidence": 0.95
+}
+
+Ticket 2: I was charged twice for my monthly subscription.
+Groq: {
+    "category": "Billing",
+    "confidence": 0.98
+}
+Ollama: {
+    "category": "Billing",
+    "confidence": 0.95
+}
+
+Ticket 3: The application crashes whenever I upload a file.
+Groq: {
+    "category": "Technical",
+    "confidence": 0.98
+}
+Ollama: {
+    "category": "Technical",
+    "confidence": 0.95
+}
+
+Ticket 4: My order has not arrived even though the delivery date has passed.
+Groq: {
+    "category": "Shipping",
+    "confidence": 0.98
+}
+Ollama: {
+    "category": "Shipping",
+    "confidence": 0.95
+}
+
+Ticket 5: I want to cancel my subscription and request a refund.
+Groq: {
+    "category": "Cancellation",
+    "confidence": 0.98
+}
+Ollama: {
+    "category": "Cancellation",
+    "confidence": 0.95
+}
+
+--- JSON VALIDATION RESULTS ---
+Groq Valid JSON: 5/5
+Ollama Valid JSON: 5/5

@@ -1,0 +1,79 @@
+PROGRAM
+
+
+
+import llm
+
+model = llm.get_model("groq/openai/gpt-oss-120b")
+
+response = model.prompt("Explain artificial intelligence in simple words")
+
+print(response.text()) 
+
+
+
+
+
+
+
+
+
+
+
+
+OUTPUT
+
+
+
+
+
+(.venv) C:\Users\DEEPTHI SREE\OneDrive\Desktop\AI-Core>python 1_groq_demo.py
+**Artificial Intelligence (AI) – a simple picture**
+
+Imagine a child learning to recognize things, solve puzzles, or follow instructions. AI is a way of giving computers (or robots) similar “learning” abilities, so they can do tasks that normally need human thinking.
+
+**Key ideas, broken down:**
+
+| Idea | What it means in everyday language |
+|------|--------------------------------------|
+| **Data** | The raw facts the computer sees – pictures, words, numbers, sounds, etc. |
+| **Learning** | The computer looks at lots of examples (like a child looking at many cats) and figures out patterns. |
+| **Model** | A set of rules or a “brain‑like” structure the computer builds from those patterns. |
+| **Prediction / Decision** | Using the model, the computer can guess new things (e.g., “Is this a cat?”) or choose an action (e.g., “Turn left”). |
+
+### A simple analogy
+
+1. **Teaching a dog tricks** – You give the dog treats when it sits, so it learns to sit on command.  
+2. **Teaching a computer** – You feed the computer many labeled pictures (cat vs. dog). When it sees a new picture, it decides “cat” or “dog” based on what it learned.
+
+### Everyday examples you already see
+
+| Example | How AI works behind the scenes |
+|---------|--------------------------------|
+| **Smartphone voice assistants** (Siri, Google) | They turn spoken words into text, understand the intent, and reply or perform actions. |
+| **Spam filters** in email | They look at patterns in past spam messages and block similar ones. |
+| **Movie recommendations** (Netflix, YouTube) | They analyze what you’ve watched and suggest similar titles. |
+| **Self‑driving cars** | They process camera and sensor data, recognize other cars, pedestrians, traffic signs, and decide how to steer. |
+
+### What AI *isn't* (common myths)
+
+- **Not magic:** It doesn’t “know” things the way humans do; it only follows the patterns it’s been shown.
+- **Not always right:** If the training data is flawed or limited, the AI can make mistakes or be biased.
+- **Not conscious:** AI doesn’t have feelings, desires, or self‑awareness.
+
+### How a basic AI system is built (in 3 simple steps)
+
+1. **Collect data:** Gather lots of examples (e.g., thousands of labeled photos).
+2. **Train a model:** Run a computer program (often called a *neural network* for deep learning) that adjusts its internal numbers to match the examples.
+3. **Use the model:** Feed new, unseen data to the trained model and get its prediction or decision.
+
+### Why it matters
+
+- **Speed:** AI can sift through huge amounts of data in seconds—far faster than a human.
+- **Automation:** Repetitive or dangerous tasks can be handled by machines (e.g., sorting packages, monitoring industrial equipment).
+- **Insight:** AI can spot subtle patterns that help doctors diagnose diseases, help farmers predict crop yields, or help scientists discover new materials.
+
+---
+
+**In a nutshell:**  
+Artificial intelligence is a set of computer techniques that let machines learn from data, recognize patterns, and make decisions—much like how we humans learn from experience, but without emotions or consciousness. It’s the technology behind voice assistants, recommendation engines, self‑driving cars, and many other tools that make our lives easier and more efficient.

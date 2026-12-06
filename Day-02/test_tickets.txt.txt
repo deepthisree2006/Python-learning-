@@ -1,0 +1,20 @@
+
+TICKET 1:
+I cannot log in to my account. It says incorrect password.
+Expected Category: Account
+
+TICKET 2:
+I was charged twice for my monthly subscription.
+Expected Category: Billing
+
+TICKET 3:
+The application crashes whenever I upload a file.
+Expected Category: Technical
+
+TICKET 4:
+My order has not arrived even though the delivery date has passed.
+Expected Category: Shipping
+
+TICKET 5:
+I want to cancel my subscription and request a refund.
+Expected Category: Cancellation

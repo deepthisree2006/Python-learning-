@@ -1,0 +1,33 @@
+OUTPUT:
+
+
+
+(.venv) C:\Users\DEEPTHI SREE\OneDrive\Desktop\AI-Core\Day-02>py few_shot.py
+
+Ticket 1: I cannot log in to my account. It says incorrect password.
+Groq: Account
+Ollama: Category: Account
+
+Ticket 2: I was charged twice for my monthly subscription.
+Groq: Billing
+Ollama: Category: Billing
+
+Ticket 3: The application crashes whenever I upload a file.
+Groq: Technical
+Ollama: Based on the description, I would classify the ticket as:
+
+Category: Technical
+
+The reason is that the issue is related to the application's functionality (crashing when uploading a file), which falls under the technical support category.
+
+Ticket 4: My order has not arrived even though the delivery date has passed.
+Groq: Shipping
+Ollama: Category: Shipping
+
+Ticket 5: I want to cancel my subscription and request a refund.
+Groq: Cancellation
+Ollama: Category: Cancellation
+
+--- FEW-SHOT RESULTS ---
+Groq Routing Score: 5/5
+Ollama Routing Score: 5/5

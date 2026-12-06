@@ -1,0 +1,29 @@
+OUTPUT:
+
+
+
+(.venv) C:\Users\DEEPTHI SREE\OneDrive\Desktop\AI-Core\Day-02>py zero_shot.py
+
+Ticket 1: I cannot log in to my account. It says incorrect password.
+Groq: Account
+Ollama: Technical
+
+Ticket 2: I was charged twice for my monthly subscription.
+Groq: Billing
+Ollama: Technical
+
+Ticket 3: The application crashes whenever I upload a file.
+Groq: Technical
+Ollama: Technical
+
+Ticket 4: My order has not arrived even though the delivery date has passed.
+Groq: Shipping
+Ollama: Technical
+
+Ticket 5: I want to cancel my subscription and request a refund.
+Groq: Cancellation
+Ollama: Cancellation.
+
+--- ZERO-SHOT RESULTS ---
+Groq Routing Score: 5/5
+Ollama Routing Score: 2/5
