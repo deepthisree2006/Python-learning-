@@ -1,0 +1,68 @@
+PROGRAM:
+
+
+
+import llm
+
+model = llm.get_model("groq/openai/gpt-oss-120b")
+
+# Standing rule for this call ("system" level / role)
+tutor_rule = (
+    "You are a Python tutor for beginners. "
+    "Explain in 2 short sentences and give one simple example."
+)
+
+# 1. First API call: system rule + first user question
+response_1 = model.prompt(
+    "What is a Python list?",
+    system=tutor_rule,
+)
+print("Call 1 (list):")
+print(response_1.text())
+print("-" * 40)
+
+# 2. Second independent call: separate request (stateless)
+# We pass system= again because each prompt call is independent.
+response_2 = model.prompt(
+    "What is a Python dictionary?",
+    system=tutor_rule,
+)
+print("Call 2 (dictionary - independent):")
+print(response_2.text())
+print("-" * 40)
+
+
+
+
+
+
+
+
+
+
+
+
+OUTPUT:
+
+Active code page: 65001
+
+C:\Users\DEEPTHI SREE\OneDrive\Desktop\AI-Core>"c:\Users\DEEPTHI SREE\OneDrive\Desktop\AI-Core\.venv\Scripts\activate.bat"
+
+(.venv) C:\Users\DEEPTHI SREE\OneDrive\Desktop\AI-Core>py 2_groq_message_response.py
+Call 1 (list):
+A Python list is an ordered collection that can hold any number of items, even of different types. You create a list with square brackets and retrieve elements by their index (starting at 0).
+
+```python
+fruits = ["apple", "banana", "cherry"]
+print(fruits[1])   # Output: banana
+```
+----------------------------------------
+Call 2 (dictionary - independent):
+A Python dictionary stores data as **key‑value pairs**, letting you retrieve a value quickly by its unique key. It is mutable, so you can add, change, or remove entries after it’s created.  
+
+```python
+# Example dictionary
+person = {"name": "Alice", "age": 30}
+print(person["name"])   # Output: Alice
+```
+----------------------------------------

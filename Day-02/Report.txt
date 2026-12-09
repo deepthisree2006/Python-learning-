@@ -1,0 +1,37 @@
+
+DAY 2 - SUPPORT TICKET CLASSIFIER REPORT
+
+1. TEST TICKETS
+Created five fictional support tickets:
+Account, Billing, Technical, Shipping and Cancellation.
+
+2. ZERO-SHOT PROMPT
+Classify the support ticket into exactly one category:
+Account, Billing, Technical, Shipping, Cancellation.
+Return only the category name.
+
+Groq Score: 5/5
+Ollama Score: 2/5
+
+3. FEW-SHOT PROMPT
+Used five examples covering all five categories.
+The model classified new tickets using the given examples.
+
+Groq Score: 5/5
+Ollama Score: 5/5
+
+4. JSON VALIDATION
+Used a JSON template containing category and confidence fields.
+
+Groq Valid JSON: 5/5
+Ollama Valid JSON: 5/5
+
+5. ONE LIMITATION
+The model may produce incorrect classifications when
+the ticket description is unclear or contains multiple issues.
+
+6. CONCLUSION
+Few-shot prompting improved Ollama's classification
+performance from 2/5 to 5/5 in this test.
+Both models generated valid JSON responses for all
+five tickets.

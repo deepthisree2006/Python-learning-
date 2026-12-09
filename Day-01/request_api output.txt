@@ -1,0 +1,40 @@
+
+
+OUTPUT:
+
+
+(.venv) C:\Users\DEEPTHI SREE\OneDrive\Desktop\AI-Core>py request_api.py
+HTTP Status Code: 200
+{
+    "id": "chatcmpl-290b35c0-a3f5-49c9-98e8-4c7664c9a5c9",
+    "object": "chat.completion",
+    "created": 1796466544,
+    "model": "qwen/qwen3.8-27b",
+    "choices": [
+        {
+            "index": 0,
+            "message": {
+                "role": "assistant",
+                "content": "Imagine you are trying to understand a long sentence, but you can only read one word at a time, from left to right. If the first word is \"The,\" your brain forgets it by the time you reach the last word. That\u2019s how older AI (like RNNs) worked.\n\n**Transformers** are different. They read the **entire sentence at once**.\n\nHere\u2019s a simple analogy to understand how they work:\n\n### \ud83c\udf7d\ufe0f The \"Dinner Party\" Analogy\n\nImagine a dinner party where everyone is talking at the same time.\n\n1. **Everyone hears everyone else**:  \n   In a Transformer, when the AI processes a word (like \"cat\"), it doesn\u2019t just look at the word before or after it. It looks at **all the other words in the sentence** at the same time.  \n   \u2192 So, if the sentence is *\"The cat sat on the mat because it was tired,\"* the word **\"it\"** instantly knows it refers to **\"cat\"** because it can \"see\" the whole context.\n\n2. **Attention is the key**:  \n   Not all words are equally important. The AI uses something called **\"Attention\"** to decide which words matter most for each word.  \n   \u2192 For the word **\"tired,\"** the AI pays more attention to **\"cat\"** (who is tired?) and less to **\"mat\"** (the mat isn\u2019t tired).  \n   \u2192 This is like how, at a dinner party, you might focus more on what your friend says than on the background noise.\n\n3. **Parallel processing**:  \n   Because every word looks at every other word at the same time, Transformers are **much faster** than older models. They don\u2019t have to wait for one word to be processed before moving to the next.\n\n---\n\n### \ud83e\udde0 Why is this a big deal?\n\n- **Better Understanding**: Transformers grasp long-range relationships in text (or images, or audio) much better.\n- **Speed**: They can process data in parallel, which makes training and using them faster.\n- **Versatility**: The same architecture can be used for text (like ChatGPT), image recognition, speech, and even protein folding in biology.\n\n---\n\n### \ud83d\udccc In One Sentence:\n> A Transformer is an AI model that \"looks at the whole picture at once\" and uses **attention** to figure out which parts are most important for understanding each piece.\n\nThat\u2019s why Transformers power today\u2019s most advanced AI, like the one you\u2019re talking to right now! \ud83d\ude0a"
+            },
+            "logprobs": null,
+            "finish_reason": "stop"
+        }
+    ],
+    "usage": {
+        "queue_time": 0.062085608,
+        "prompt_tokens": 30,
+        "prompt_time": 2.911e-05,
+        "completion_tokens": 533,
+        "completion_time": 1.9970213650000002,
+        "total_tokens": 563,
+        "total_time": 1.997050475
+    },
+    "usage_breakdown": null,
+    "system_fingerprint": "fp_3f7cb2e2dd",
+    "x_groq": {
+        "id": "req_01m92w01w7ez8b4dyz4s03p6c8",
+        "seed": 1448785007
+    },
+    "service_tier": "on_demand"
+}

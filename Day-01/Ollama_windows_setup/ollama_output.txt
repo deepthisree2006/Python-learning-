@@ -1,0 +1,110 @@
+OUTPUT:
+
+
+Windows PowerShell
+Copyright (C) Microsoft Corporation. All rights reserved.
+
+PS C:\Users\DEEPTHI SREE> ollama --version
+ollama version is 0.40.21
+PS C:\Users\DEEPTHI SREE> Invoke-RestMethod -Uri "http://localhost:11434"
+Ollama is running
+
+
+
+PS C:\Users\DEEPTHI SREE> ollama run llama3.2
+pulling manifest
+pulling dde5aa3fc5ff: 100% ▕██████▏ 2.0 GB
+pulling fcc5a6bec9da: 100% ▕██████▏ 7.7 KB
+pulling 34bb5ab01051: 100% ▕██████▏  561 B
+verifying sha256 digest
+writing manifest
+success
+>>>
+>>> Explain Python in simple words with one example.
+**What is Python?**
+
+Python is a programming language that helps computers
+understand and perform tasks. It's like a set of instructions
+that a computer can follow to solve problems.
+
+**Think of it like cooking:**
+
+Imagine you want to make a sandwich. You need to follow a
+recipe with steps like "take 2 slices of bread", "add 1 slice
+of cheese", and "put the other slice of bread on top". Python
+is like a recipe book that gives you instructions on how to
+write code, which the computer can then follow to solve a
+problem.
+
+**Example:**
+
+Let's say you want to write a Python program to add two
+numbers. Here's an example:
+```
+# This is the start of the program
+x = 2  # assign the value 2 to x
+y = 3  # assign the value 3 to y
+
+# Now, let's add x and y
+result = x + y  # the computer will follow this step
+print(result)  # the computer will print the result
+```
+In this example, we assign values to `x` and `y`, and then we
+add them together using the `+` operator. The computer follows
+these steps and prints the result, which is `5` in this case.
+
+That's Python in a nutshell!
+
+>>> /bye
+PS C:\Users\DEEPTHI SREE> ollama run llama3.2 "Write a short Python function to check if a number is prime."
+def is_prime(n):
+    if n <= 1:
+        return False
+    for i in range(2, int(n**0.5) + 1):
+        if n % i == 0:
+            return False
+    return True
+
+PS C:\Users\DEEPTHI SREE> $body = @{
+>>     model = "llama3.2"
+>>     messages = @(
+>>         @{
+>>             role = "user"
+>>             content = "Give me two tips for writing clean code."
+>>         }
+>>     )
+>>     stream = $false
+>> } | ConvertTo-Json -Depth 3
+PS C:\Users\DEEPTHI SREE>
+PS C:\Users\DEEPTHI SREE> $response = Invoke-RestMethod -Uri "http://localhost:11434/api/chat" -Method Post -Body $body -ContentType "application/json"
+PS C:\Users\DEEPTHI SREE>
+PS C:\Users\DEEPTHI SREE> $response.message.content
+Here are two tips for writing clean code:
+
+1. **Follow the Single Responsibility Principle (SRP)**: This principle states that a function or module should have only one reason to change. In other words, it should have a single responsibility or purpose. This means that if you need to change one thing, it shouldn't affect anything else.
+
+To follow SRP, ask yourself:
+- What is the main purpose of this function or module?
+- Is it doing too many things?
+- Can it be broken down into smaller, more focused functions?
+
+2. **Use Meaningful Variable Names and Comments**: Using clear and descriptive variable names and comments can greatly improve the readability and maintainability of your code. This makes it easier for others (and yourself) to understand what the code is doing and why.
+
+Some best practices for variable names include:
+- Using camelCase or underscore notation for variable names
+- Avoiding single-letter variable names
+- Using descriptive names that indicate the type of data or the purpose of the variable
+
+As for comments, consider:
+- Adding comments to explain the purpose of a function or module
+- Using comments to explain complex logic or algorithm
+- Keeping comments concise and focused on explaining the code, not the author's thoughts or opinions.
+
+By following these tips, you can write clean, maintainable code that is easy to understand and modify.
+PS C:\Users\DEEPTHI SREE>
+PS C:\Users\DEEPTHI SREE>
+PS C:\Users\DEEPTHI SREE> ollama listollama list
+Error: unknown command "listollama" for "ollama"
+PS C:\Users\DEEPTHI SREE> ollama list
+NAME               ID              SIZE      MODIFIED
+llama3.2:latest    a80c4f17acd5    2.0 GB    3 minutes ago
