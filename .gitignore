@@ -1,6 +1,0 @@
-.venv/
-Day-01/.venv/
-Day-02/.venv/
-.env
-__pycache__/
-*.pyc
